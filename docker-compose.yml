@@ -1,0 +1,13 @@
+services:
+  comarca:
+    image: juanjesus111/comarca:1.0
+    container_name: comarca-compose
+    ports:
+      - "8091:80"
+    restart: unless-stopped
+    networks:
+      - red-comarca
+
+networks:
+  red-comarca:
+    driver: bridge
